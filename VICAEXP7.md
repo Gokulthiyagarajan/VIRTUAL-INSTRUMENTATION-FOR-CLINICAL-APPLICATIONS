@@ -22,7 +22,7 @@ Procedure Without Express:
 
 ---
 * Set the Voltage Maximum and Minimum to -5/5 V
-* Save the program (CTRL + S). From the Front panel tool bar menu select
+* Save the program (CTRL + S). From the Front Panel tool bar menu select
 * Operate →Run (or press CTRL + R) to execute the program.
 * Raw ECG Signal Output:
 <img width="1206" height="632" alt="image" src="https://github.com/user-attachments/assets/2845d96e-20f6-4cc8-b84c-3f5dcab2b900" />
@@ -65,4 +65,5 @@ Final Block Diagram:
 Final Front Panel:
 <img width="1850" height="756" alt="image" src="https://github.com/user-attachments/assets/36cb221f-01c1-431a-900c-d7bf3b4e8418" />
 
-Result: Thus the raw ECG signal (0-40Hz) was acquired and its FFT was obtained. Power line interference occurred at 50Hz.
+Result: 
+Thus the raw ECG signal (0-40Hz) was acquired and its FFT was obtained. Power line interference occurred at 50Hz.
